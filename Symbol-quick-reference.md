@@ -1,14 +1,14 @@
 When creating data bindings in symbols, here are some tips
 
-## Background images
+### Background images
 Get: style.backgroundImage
 From: "url(" + state.backgroundImage + ")"
 
-## Image
+### Image
 Get: component.options.image
 
-## Background color
+### Background color
 Get: style.background-color
 
-## Corner roundness
+### Corner roundness
 Get: style.borderRadius
