@@ -54,3 +54,7 @@ Now add a new binding on the image: use the dropdown to choose Image on the left
 ![]( https://cdn.builder.io/api/v1/image/assets%2F920a1a1d699d49c2994859ebc647fc8f%2F3a3b80a30f644fe598342b4e294f08de)
 
 That's it, now you can choose an image in the input area on the left and it'll bind the result to the image on the page.
+
+Here is a screencast of the final product:
+https://cdn.builder.io/api/v1/file/assets%2F920a1a1d699d49c2994859ebc647fc8f%2Fcad907aa4f044439991f1c4682b0ce9a
+`
