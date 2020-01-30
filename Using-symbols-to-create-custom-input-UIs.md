@@ -1,9 +1,6 @@
-This guide will show you how to use symbols to create custom UIs that you can use inputs to other components or pages.
+This guide will show you how to use symbols to create custom UIs that you can use as inputs to other components or pages.
 
-We'll hook up an external API to pull data into builder, and then allow users to select data from the API that they want to use as an input in their component or page.
-
-Here is the end results:
-ADD GIF OR VIDEO
+We'll hook up an external API to pull data into builder, and then allow users to select data from the API that they want to use as an input to their component or page.
 
 ## Creating the input Symbol
 
