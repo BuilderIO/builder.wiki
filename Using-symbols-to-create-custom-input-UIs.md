@@ -7,12 +7,14 @@ ADD GIF OR VIDEO
 
 ## Creating the input Symbol
 
-### Basic set-up
+### Basic setup
 
 For this example, I'm going to use an API from NASA that returns some images taken by the Mars Rover. The API request I'm using is: https://api.nasa.gov/mars-photos/api/v1/rovers/curiosity/photos?sol=1000&api_key=API_KEY&page=1
 
 To bind the response data to your symbol state, click on the + DATA SOURCE button in the Data tab of the Builder Editor. A popup will appear where you can add the API request and the state property you want to bind the results to, in this case we use `roverImages`.
 ![]( https://cdn.builder.io/api/v1/image/assets%2F920a1a1d699d49c2994859ebc647fc8f%2Fb425154b9ed24d3a891d29074cb39e23)
+
+_For more information on using external data in Builder, check out our guide on advanced data fetching: https://builder.io/c/docs/guides/advanced-data. Using these techniques, you could set up an input that has a search bar and fetches data from an API based on the input then displays the some output for the user to select from._
 
 Now that we have the results on our state object, we can repeat over the image results and bind the image values to an image that will show up in the editor.
 ![]( https://cdn.builder.io/api/v1/image/assets%2F920a1a1d699d49c2994859ebc647fc8f%2F8d41a52dedc344799cc5d6f5ea4c2c3b)
