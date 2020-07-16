@@ -8,7 +8,7 @@ From: "url(" + state.backgroundImage + ")"
 Get: component.options.image
 
 ### Background color
-Get: style.background-color
+Get: style.backgroundColor
 
 ### Corner roundness
 Get: style.borderRadius
